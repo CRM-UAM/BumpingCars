@@ -30,9 +30,11 @@ Other:
 
 A repurposed 3D parallelepiped was used as a fender for the the bumping cars, enabling the participants to use it to activate the bumpers in their opponent's robot.
 
+![Components in the Robot](imgs/components.png)
+
 ### Circuit
 
-![Components in the Robot](imgs/components.png)
+![Circuit](imgs/bumping_cars_circuit_bb.png)
 
 #### LED Array
 
